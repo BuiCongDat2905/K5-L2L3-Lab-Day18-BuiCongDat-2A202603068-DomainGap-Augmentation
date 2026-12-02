@@ -1,0 +1,10 @@
+{
+  "note": "Thử mosaic để ghép nhiều cảnh trong mỗi ảnh train và tăng đa dạng bố cục.",
+  "real": 1,
+  "synth": {"count": 100},
+  "augment": {"mosaic": 0.5},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
